@@ -1,0 +1,10 @@
+name: ara3897
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Emergency Drill Trainer — hands-on accessible emergency trainer with progressive exercises and immediate feedback (ARA 3897, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3897:
+    main: src/main.cr
