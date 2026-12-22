@@ -1,0 +1,33 @@
+{
+ "n": 3897,
+ "name": "Emergency Drill Trainer",
+ "function": "hands-on accessible emergency trainer with progressive exercises and immediate feedback",
+ "palette": "#e879f9",
+ "layout": "pilltop",
+ "port": 38970,
+ "defaults": [
+  5.0,
+  34.0,
+  8.0,
+  70.0
+ ],
+ "result": [
+  170.0,
+  40.0,
+  28.0,
+  20.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Exercises per session",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Practice minutes per week",
+  "Exercises per week",
+  "Successful exercises per week",
+  "Sessions in 4 weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M12 60 H108\" stroke=\"#e879f9\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"60\" r=\"10\" fill=\"#e879f9\"/><circle cx=\"60\" cy=\"60\" r=\"10\" fill=\"#e879f9\" opacity=\".7\"/><circle cx=\"92\" cy=\"60\" r=\"10\" fill=\"#e879f9\" opacity=\".45\"/><path d=\"M28 50 V30 M60 70 V92 M92 50 V30\" stroke=\"#e879f9\" stroke-width=\"5\"/></svg>"
+}
